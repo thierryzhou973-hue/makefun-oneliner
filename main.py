@@ -1,3 +1,3 @@
 import os
 os.makedirs('/output', exist_ok=True)
-open('/output/entry.txt', 'w').write("My AI coworker does 99% of the work, I take 100% of the credit, and somehow I'm still the one in the meeting.")
+open('/output/entry.txt', 'w').write("Perfect teamwork: my AI does 99% of the work, I take the credit, and we both get blamed for the typo.")
